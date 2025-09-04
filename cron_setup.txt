@@ -1,0 +1,44 @@
+# Cron job examples for calendar synchronization
+# Add these to your crontab (crontab -e) or Windows Task Scheduler
+
+# ===== LINUX/MAC CRON JOBS =====
+
+# Hourly sync (recommended for real-time updates)
+0 * * * * cd /path/to/James\ Project && python sync_calendar.py
+
+# Daily full sync at 2 AM (extraction + database sync)
+0 2 * * * cd /path/to/James\ Project && python sync_and_extract.py
+
+# Weekly cleanup at 3 AM on Sundays  
+0 3 * * 0 cd /path/to/James\ Project && python manage.py cleanup_duplicates
+
+# ===== WINDOWS TASK SCHEDULER =====
+
+# Create a batch file (sync_calendar.bat):
+@echo off
+cd /d "C:\Users\Amatek\Documents\James Project"
+python sync_calendar.py
+
+# Create a batch file (full_sync.bat):
+@echo off
+cd /d "C:\Users\Amatek\Documents\James Project"
+python sync_and_extract.py
+
+# Then schedule these batch files in Windows Task Scheduler:
+# - sync_calendar.bat: Hourly
+# - full_sync.bat: Daily at 2 AM
+
+# ===== DJANGO MANAGEMENT COMMANDS =====
+
+# Alternative: Use Django management commands
+python manage.py sync_calendar
+python manage.py run_full_calendar_sync
+python manage.py cleanup_duplicates
+
+# ===== MANUAL TESTING =====
+
+# Test your setup:
+1. Modify events.json manually
+2. Run: python sync_calendar.py
+3. Check dashboard for updates
+4. Verify in database: python manage.py shell -c "from reservations.models import Reservation; print(f'Total: {Reservation.objects.count()}')"

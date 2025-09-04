@@ -1,0 +1,117 @@
+2025-08-06 00:27:19,089 - INFO -    • Created: 0 reservations
+2025-08-06 00:27:19,089 - INFO -    • Updated: 94 reservations
+2025-08-06 00:27:19,090 - INFO -    • Cancelled: 0 reservations
+2025-08-06 00:27:19,090 - INFO -    • Cleaned up: 15 old records
+2025-08-06 00:28:32,725 - INFO - C:\Users\Amatek\Documents\James Project\hotel_checkin\settings.py changed, reloading.
+2025-08-06 00:28:49,804 - INFO - C:\Users\Amatek\Documents\James Project\hotel_checkin\settings.py changed, reloading.
+2025-08-06 00:29:30,787 - INFO - C:\Users\Amatek\Documents\James Project\hotel_checkin\settings.py changed, reloading.
+2025-08-06 00:30:55,603 - INFO -    • Created: 0 reservations
+2025-08-06 00:30:55,604 - INFO -    • Updated: 94 reservations
+2025-08-06 00:30:55,604 - INFO -    • Cancelled: 0 reservations
+2025-08-06 00:30:55,604 - INFO -    • Cleaned up: 0 old records
+2025-08-06 00:32:35,414 - INFO - C:\Users\Amatek\Documents\James Project\reservations\urls.py changed, reloading.
+INFO 2025-08-10 00:43:45,357 apps 14504 20468 Auto sync service not started (disabled in settings)
+INFO 2025-08-10 00:43:52,731 apps 13236 14712 Auto sync service not started (disabled in settings)
+INFO 2025-08-10 01:02:30,484 auto_sync 5364 15352 Starting auto sync service
+INFO 2025-08-10 01:02:30,488 auto_sync 5364 15352 Next sync scheduled for: 2025-08-10 00:17:30
+INFO 2025-08-10 01:02:30,488 apps 5364 15352 Auto sync service started with Django
+INFO 2025-08-10 01:02:30,717 auto_sync 5364 15352 Force sync triggered
+INFO 2025-08-10 01:02:30,718 auto_sync 5364 22832 Starting automatic calendar sync
+INFO 2025-08-10 01:11:04,111 auto_sync 4804 23500 Starting auto sync service
+INFO 2025-08-10 01:11:04,112 auto_sync 4804 23500 Next sync scheduled for: 2025-08-10 00:26:04
+INFO 2025-08-10 01:11:04,113 apps 4804 23500 Auto sync service started with Django
+INFO 2025-08-10 01:11:04,914 auto_sync 21456 22468 Starting auto sync service
+INFO 2025-08-10 01:11:04,916 auto_sync 21456 22468 Next sync scheduled for: 2025-08-10 00:26:04
+INFO 2025-08-10 01:11:04,917 apps 21456 22468 Auto sync service started with Django
+INFO 2025-08-10 01:11:24,406 auto_sync 21456 13096 Force sync triggered
+INFO 2025-08-10 01:11:24,407 auto_sync 21456 14920 Starting automatic calendar sync
+INFO 2025-08-10 01:11:25,595 auto_sync 21456 14920 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 01:11:25,598 auto_sync 21456 14920 Next sync scheduled for: 2025-08-10 00:26:25
+INFO 2025-08-10 01:11:43,191 auto_sync 21456 13096 Auto sync service stopped
+INFO 2025-08-10 01:11:43,191 auto_sync 21456 13096 Starting auto sync service
+INFO 2025-08-10 01:11:43,194 auto_sync 21456 13096 Next sync scheduled for: 2025-08-10 00:16:43
+INFO 2025-08-10 01:16:43,214 auto_sync 21456 6468 Starting automatic calendar sync
+INFO 2025-08-10 01:16:47,314 auto_sync 21456 6468 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 01:16:47,365 auto_sync 21456 6468 Next sync scheduled for: 2025-08-10 00:21:47
+INFO 2025-08-10 12:44:59,603 auto_sync 1336 12080 Starting auto sync service
+INFO 2025-08-10 12:44:59,606 auto_sync 1336 12080 Next sync scheduled for: 2025-08-10 11:49:59
+INFO 2025-08-10 12:44:59,606 apps 1336 12080 Auto sync service started with Django
+INFO 2025-08-10 12:45:00,822 auto_sync 15724 9740 Starting auto sync service
+INFO 2025-08-10 12:45:00,824 auto_sync 15724 9740 Next sync scheduled for: 2025-08-10 11:50:00
+INFO 2025-08-10 12:45:00,824 apps 15724 9740 Auto sync service started with Django
+INFO 2025-08-10 12:45:42,293 auto_sync 9680 4648 Starting auto sync service
+INFO 2025-08-10 12:45:42,295 auto_sync 9680 4648 Next sync scheduled for: 2025-08-10 11:50:42
+INFO 2025-08-10 12:45:42,295 apps 9680 4648 Auto sync service started with Django
+INFO 2025-08-10 12:45:43,190 auto_sync 2280 4964 Starting auto sync service
+INFO 2025-08-10 12:45:43,192 auto_sync 2280 4964 Next sync scheduled for: 2025-08-10 11:50:43
+INFO 2025-08-10 12:45:43,192 apps 2280 4964 Auto sync service started with Django
+INFO 2025-08-10 12:50:42,297 auto_sync 9680 1992 Starting automatic calendar sync
+INFO 2025-08-10 12:50:43,202 auto_sync 2280 16032 Starting automatic calendar sync
+INFO 2025-08-10 12:50:43,557 auto_sync 9680 1992 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 12:50:43,560 auto_sync 9680 1992 Next sync scheduled for: 2025-08-10 11:55:43
+INFO 2025-08-10 12:50:45,301 auto_sync 2280 16032 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 12:50:45,303 auto_sync 2280 16032 Next sync scheduled for: 2025-08-10 11:55:45
+INFO 2025-08-10 12:55:43,562 auto_sync 9680 21152 Starting automatic calendar sync
+INFO 2025-08-10 12:55:45,314 auto_sync 2280 6428 Starting automatic calendar sync
+INFO 2025-08-10 12:55:46,195 auto_sync 9680 21152 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 12:55:46,197 auto_sync 9680 21152 Next sync scheduled for: 2025-08-10 12:00:46
+INFO 2025-08-10 12:55:46,634 auto_sync 2280 6428 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 12:55:46,637 auto_sync 2280 6428 Next sync scheduled for: 2025-08-10 12:00:46
+INFO 2025-08-10 13:00:46,205 auto_sync 9680 5276 Starting automatic calendar sync
+INFO 2025-08-10 13:00:46,638 auto_sync 2280 4880 Starting automatic calendar sync
+INFO 2025-08-10 13:00:47,429 auto_sync 9680 5276 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:00:47,431 auto_sync 9680 5276 Next sync scheduled for: 2025-08-10 12:05:47
+INFO 2025-08-10 13:00:47,910 auto_sync 2280 4880 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:00:47,912 auto_sync 2280 4880 Next sync scheduled for: 2025-08-10 12:05:47
+INFO 2025-08-10 13:05:47,436 auto_sync 9680 8100 Starting automatic calendar sync
+INFO 2025-08-10 13:05:47,916 auto_sync 2280 7240 Starting automatic calendar sync
+INFO 2025-08-10 13:05:48,570 auto_sync 9680 8100 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:05:48,572 auto_sync 9680 8100 Next sync scheduled for: 2025-08-10 12:10:48
+INFO 2025-08-10 13:05:48,930 auto_sync 2280 7240 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:05:48,931 auto_sync 2280 7240 Next sync scheduled for: 2025-08-10 12:10:48
+INFO 2025-08-10 13:10:48,573 auto_sync 9680 11952 Starting automatic calendar sync
+INFO 2025-08-10 13:10:48,947 auto_sync 2280 20236 Starting automatic calendar sync
+INFO 2025-08-10 13:10:50,566 auto_sync 9680 11952 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:10:50,568 auto_sync 9680 11952 Next sync scheduled for: 2025-08-10 12:15:50
+INFO 2025-08-10 13:10:52,090 auto_sync 2280 20236 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:10:52,092 auto_sync 2280 20236 Next sync scheduled for: 2025-08-10 12:15:52
+INFO 2025-08-10 13:15:50,580 auto_sync 9680 9800 Starting automatic calendar sync
+INFO 2025-08-10 13:15:52,096 auto_sync 2280 13388 Starting automatic calendar sync
+INFO 2025-08-10 13:15:53,152 auto_sync 9680 9800 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:15:53,154 auto_sync 9680 9800 Next sync scheduled for: 2025-08-10 12:20:53
+INFO 2025-08-10 13:15:55,230 auto_sync 2280 13388 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:15:55,232 auto_sync 2280 13388 Next sync scheduled for: 2025-08-10 12:20:55
+INFO 2025-08-10 13:20:53,160 auto_sync 9680 17492 Starting automatic calendar sync
+INFO 2025-08-10 13:20:54,668 auto_sync 9680 17492 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:20:54,670 auto_sync 9680 17492 Next sync scheduled for: 2025-08-10 12:25:54
+INFO 2025-08-10 13:20:55,236 auto_sync 2280 19672 Starting automatic calendar sync
+INFO 2025-08-10 13:20:56,548 auto_sync 2280 19672 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:20:56,550 auto_sync 2280 19672 Next sync scheduled for: 2025-08-10 12:25:56
+INFO 2025-08-10 13:25:54,671 auto_sync 9680 1764 Starting automatic calendar sync
+INFO 2025-08-10 13:25:56,558 auto_sync 2280 18508 Starting automatic calendar sync
+INFO 2025-08-10 13:25:57,004 auto_sync 9680 1764 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:25:57,007 auto_sync 9680 1764 Next sync scheduled for: 2025-08-10 12:30:57
+INFO 2025-08-10 13:25:58,112 auto_sync 2280 18508 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:25:58,115 auto_sync 2280 18508 Next sync scheduled for: 2025-08-10 12:30:58
+INFO 2025-08-10 13:30:57,019 auto_sync 9680 19528 Starting automatic calendar sync
+INFO 2025-08-10 13:30:58,117 auto_sync 2280 15544 Starting automatic calendar sync
+INFO 2025-08-10 13:30:59,393 auto_sync 2280 15544 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:30:59,394 auto_sync 2280 15544 Next sync scheduled for: 2025-08-10 12:35:59
+INFO 2025-08-10 13:30:59,413 auto_sync 9680 19528 Auto sync completed successfully: {'created': 0, 'updated': 0, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 94, 'checkins_deleted': 0}
+INFO 2025-08-10 13:30:59,417 auto_sync 9680 19528 Next sync scheduled for: 2025-08-10 12:35:59
+INFO 2025-08-18 10:26:52,671 auto_sync 1940 588 Starting auto sync service
+INFO 2025-08-18 10:26:52,674 auto_sync 1940 588 Next sync scheduled for: 2025-08-18 09:31:52
+INFO 2025-08-18 10:28:50,473 auto_sync 1940 588 Auto sync service stopped
+INFO 2025-08-18 10:28:59,528 auto_sync 1940 588 Starting auto sync service
+INFO 2025-08-18 10:28:59,530 auto_sync 1940 588 Next sync scheduled for: 2025-08-18 09:29:59
+INFO 2025-08-18 10:29:59,540 auto_sync 1940 14620 Starting automatic calendar sync
+INFO 2025-08-18 10:30:25,032 auto_sync 1940 14620 Auto sync completed successfully: {'created': 0, 'updated': 2, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 102, 'checkins_deleted': 0}
+INFO 2025-08-18 10:30:25,033 auto_sync 1940 14620 Next sync scheduled for: 2025-08-18 09:31:25
+INFO 2025-08-18 10:31:25,038 auto_sync 1940 21668 Starting automatic calendar sync
+INFO 2025-08-18 10:31:30,171 auto_sync 1940 21668 Auto sync completed successfully: {'created': 0, 'updated': 2, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 102, 'checkins_deleted': 0}
+INFO 2025-08-18 10:31:30,175 auto_sync 1940 21668 Next sync scheduled for: 2025-08-18 09:32:30
+INFO 2025-08-18 10:32:30,183 auto_sync 1940 14552 Starting automatic calendar sync
+INFO 2025-08-18 10:32:33,497 auto_sync 1940 14552 Auto sync completed successfully: {'created': 0, 'updated': 2, 'cancelled': 0, 'cleaned_up': 0, 'errors': 0, 'total_processed': 102, 'checkins_deleted': 0}
+INFO 2025-08-18 10:32:33,499 auto_sync 1940 14552 Next sync scheduled for: 2025-08-18 09:33:33
+INFO 2025-08-18 10:33:21,731 auto_sync 13080 22216 Force sync triggered
+INFO 2025-08-18 10:33:21,732 auto_sync 13080 19308 Starting automatic calendar sync
